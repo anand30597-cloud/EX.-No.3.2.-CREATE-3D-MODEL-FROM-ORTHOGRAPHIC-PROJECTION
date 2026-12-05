@@ -43,6 +43,9 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 
+[EXNO3.2 Drawing(ANAND).pdf](https://github.com/user-attachments/files/35918694/EXNO3.2.Drawing.ANAND.pdf)
+
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
 
